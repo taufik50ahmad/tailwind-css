@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+.title{
+  color: #fb2c36;
+  font-size:48px;
+  font-weight: bold;
+}
